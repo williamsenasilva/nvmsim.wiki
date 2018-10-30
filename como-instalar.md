@@ -24,12 +24,12 @@ dnf list docker-ce  --showduplicates | sort -r
 
 ## Inicialização
 
-#### Fedora
 ```
 sudo systemctl start docker
 ```
 
-#### Linux
+ou
+
 ```
 /etc/init.d/docker start
 ```
