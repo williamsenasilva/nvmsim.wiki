@@ -18,3 +18,4 @@ A Binary Instrumentation Tool
 ## Testes
 * [Debian9.5i386](erro1-debian9.5i386v0.1)
 * [Debian9.5x64](erro1-debian9.5x64v0.1)
+* [Ubuntu18 - SniperDocker](erro1-ubuntu18-snipedocker)
