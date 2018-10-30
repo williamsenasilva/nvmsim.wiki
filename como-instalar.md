@@ -22,3 +22,14 @@ sudo dnf -y install docker-ce-<VERSION STRING>
 dnf list docker-ce  --showduplicates | sort -r
 ```
 
+## Inicialização
+
+#### Fedora
+```
+sudo systemctl start docker
+```
+
+#### Linux
+```
+/etc/init.d/docker start
+```
