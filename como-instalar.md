@@ -1,32 +1,31 @@
 ## Instalação
 
 #### forma manual - no Fedora 
-comando
+* Para instalar a última versão
 ```
 sudo dnf -y install dnf-plugins-core
 sudo dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo
 sudo dnf install docker-ce
 ```
 
-comando
+* Para instalar uma versão específica
 ```
 dnf list docker-ce  --showduplicates | sort -r
 sudo dnf -y install docker-ce-<VERSION STRING>
 ```
 
 #### forma automática - em qualquer distro
-comando
 ```
 dnf list docker-ce  --showduplicates | sort -r
 ```
 
 ## Inicialização
-comando
+* via systemctl
 ```
 sudo systemctl start docker
 ```
 
-comando
+* via init.d
 
 ```
 /etc/init.d/docker start
@@ -35,12 +34,11 @@ comando
 ## Teste 
 
 #### via hello world
-Para testar a aplicação, execute
 ```
 sudo docker run hello-world
 ```
 
-Uma saída similar a resposta abaixo indica o funcionamento
+Uma saída similar a abaixo indica o funcionamento
 ```
 Unable to find image 'hello-world:latest' locally
 latest: Pulling from library/hello-world
@@ -70,12 +68,11 @@ For more examples and ideas, visit:
 ```
 
 #### via processos
-comando
 ```
 ps -ef | grep docker
 ```
 
-saída 
+uma saída similar a abaixo indica o funcionamento
 ```
 
 root      6766     1  1 20:56 ?        00:00:00 /usr/bin/dockerd
