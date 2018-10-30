@@ -1,13 +1,17 @@
-## Docker - Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
+## Docker
+Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
+
 * [Como instalar](como-instalar)
 * [Principais comandos](principais-comandos)
 
-## Sniper - SNIPER MULTI-CORE SIMULATOR
+## Sniper
+Sniper is a next generation parallel, high-speed and accurate x86 simulator. 
 * [Como começar](http://snipersim.org/w/Getting_Started)
 * [Forum](http://groups.google.com/group/snipersim)
 * [Dúvidas frequentes](http://snipersim.org/w/Frequently_Asked_Questions)
 
-## PIN - A Binary Instrumentation Tool
+## PIN
+A Binary Instrumentation Tool
 * [Downloads](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads)
 * [Guia do usuário](https://software.intel.com/sites/landingpage/pintool/docs/97619/Pin/html/)
 
