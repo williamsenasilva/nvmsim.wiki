@@ -31,8 +31,7 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 hello-world         latest              4ab4c602aa5e        7 weeks ago         1.84kB
 ```
 
-* **executar uma imagem usando nome e versão**
-obs: caso não exista localmente então será baixada
+* **executar uma imagem usando nome e versão (caso não exista localmente então será baixada)**
 ```
 docker run -ti image_name:version command
 ```
