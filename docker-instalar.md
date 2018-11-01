@@ -1,43 +1,49 @@
-## Instalação
+# Instalar
+Processo de instalação em distribuições Linux
 
-#### forma manual - no Fedora 
-* Para instalar a última versão
+* ## Fedora 
+* **instalar a última versão**
 ```
 sudo dnf -y install dnf-plugins-core
 sudo dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo
 sudo dnf install docker-ce
 ```
 
-* Para instalar uma versão específica
+* **instalar uma versão específica**
 ```
-dnf list docker-ce  --showduplicates | sort -r
 sudo dnf -y install docker-ce-<VERSION STRING>
 ```
 
-#### forma automática - em qualquer distro
+* **buscar uma versão**
 ```
 dnf list docker-ce  --showduplicates | sort -r
 ```
 
-## Inicialização
-* via systemctl
+* ## Outras distribuições
+* **Para instalar a última versão**
+```
+curl -sSL https://get.docker.com | sh
+```
+
+# Inicializar
+Inicializar a aplicação para testes
+
+* **via systemctl**
 ```
 sudo systemctl start docker
 ```
 
-* via init.d
-
+* **via init.d**
 ```
 /etc/init.d/docker start
 ```
 
-## Teste 
-
-#### via hello world
+# Testar
+Como testar se a aplicação está rodando
+* **via hello world**
 ```
 sudo docker run hello-world
 ```
-
 Uma saída similar a abaixo indica o funcionamento
 ```
 Unable to find image 'hello-world:latest' locally
@@ -67,11 +73,10 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
 
-#### via processos
+* **via processos**
 ```
 ps -ef | grep docker
 ```
-
 uma saída similar a abaixo indica o funcionamento
 ```
 
