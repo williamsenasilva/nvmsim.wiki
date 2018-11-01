@@ -1,11 +1,21 @@
-List running containers
-sudo docker ps
+* **listar containers em execução**
+```
+docker ps
+```
+exemplo de saída (sem containers em execução)
+```
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+```
 
-List image containers
-sudo docker images
+* **listar imagens**
+```
+docker images
+```
+exemplo de saída 
+```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 hello-world         latest              4ab4c602aa5e        7 weeks ago         1.84kB
+```
 
 Install Debian 9.5
 sudo docker run -i -t debian:9.5 /bin/bash
