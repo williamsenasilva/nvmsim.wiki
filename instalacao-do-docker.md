@@ -1,42 +1,44 @@
-# Linux - qualquer distro
+# Instalação
 
-## Instalar última versão do Docker
+## Linux - qualquer distro
+
+* #### Instalar última versão do Docker
 ```
 curl -sSL https://get.docker.com | sh
 ```
 
-## iniciar Docker
+* #### iniciar Docker
 ```
 /etc/init.d/docker start
 ```
 
-# Fedora 
+## Fedora 
 
-## instalar última versão manualmente
+* #### instalar última versão manualmente
 ```
 sudo dnf -y install dnf-plugins-core
 sudo dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo
 sudo dnf install docker-ce
 ```
 
-## instalar uma versão específica do Docker
+* #### instalar uma versão específica do Docker
 ```
 sudo dnf -y install docker-ce-<VERSION STRING>
 ```
 
-## listar versões disponíveis do Docker
+* #### listar versões disponíveis do Docker
 ```
 dnf list docker-ce  --showduplicates | sort -r
 ```
 
-## iniciar Docker
+* #### iniciar Docker
 ```
 sudo systemctl start docker
 ```
 
 # Testes 
 
-** Testar se aplicação está rodando via Hello World **
+* #### Testar se aplicação está rodando via Hello World
 ```
 sudo docker run hello-world
 ```
@@ -70,7 +72,7 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
 
-** Testar se aplicação está rodando via processos **
+* #### Testar se aplicação está rodando via processos
 ```
 ps -ef | grep docker
 ```
