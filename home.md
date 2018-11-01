@@ -1,15 +1,5 @@
 Documentação de todo o processo para rodar a aplicação do zero.
 
-# Preparando o ambiente
-É necessário ter o Git e o Docker instalados
-## Docker
-* #### [instalar](docker-instalacao)
-* #### [inicializar](docker-inicializacao)
-* #### [testar](docker-teste)
-## Git 
-* #### [instalar](git-instalar)
-
-## Tutoriais 
 #### Docker
 Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
 
