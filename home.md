@@ -1,9 +1,13 @@
 Documentação de todo o processo para rodar a aplicação do zero.
 
-## Preparando o ambiente
-É necessário ter o Git e o Docker instalados.
-* [instalação do Docker](instalacao-do-docker)
-* [instalação do Git](instalacao-do-git)
+# Preparando o ambiente
+É necessário ter o Git e o Docker instalados
+## Docker
+* #### [instalar](docker-instalacao)
+* #### [inicializar](docker-inicializacao)
+* #### [testar](docker-teste)
+## Git 
+* #### [instalar](git-instalar)
 
 ## Tutoriais 
 #### Docker
