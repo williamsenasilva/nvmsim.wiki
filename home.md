@@ -1,7 +1,7 @@
 Documentação de todo o processo para rodar a aplicação do zero.
 
-#### Git
-Git is a free and open source distributed version control system..
+#### Git 
+Git is a free and open source distributed version control system 
 * [Instalação](instalacao-do-git)
 * [Principais comandos](principais-comandos-do-git)
 
@@ -25,3 +25,6 @@ A Binary Instrumentation Tool
 #### Testes
 * [Debian9.5i386](erro1-debian9.5i386v0.1)
 * [Debian9.5x64](erro1-debian9.5x64v0.1)
+
+#### Links úteis
+* [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
