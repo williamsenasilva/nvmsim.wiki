@@ -3,7 +3,6 @@ Documentação de todo o processo para rodar a aplicação do zero.
 #### Docker
 Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
 
-* [Como instalar](docker-instalar)
 * [Instalação do Docker](instalacao-do-docker)
 * [Principais comandos](docker-principais-comandos)
 
