@@ -1,20 +1,11 @@
 * **listar containers em execução**
 ```
-docker ps
-```
-exemplo (sem containers em execução)
-```
-docker ps
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
-```
-
-* **listar containers**
-```
 docker container ls
+docker ps (alias)
 ```
 exemplo
 ```
-docker images
+docker container ls
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 6a74196a27be        01a697fecd4e        "/bin/bash"         14 minutes ago      Up 14 minutes                           vibrant_haibt
 
@@ -47,7 +38,7 @@ docker run -ti image_id /bin/bash
 
 * **executar uma imagem com pasta compartilhada com host**
 ```
-docker run -v /host_path:container_path -ti image_id /bin/bass
+docker run -v /host_path:container_path -ti image_id /bin/bash
 ```
 
 * **sair de um container**
