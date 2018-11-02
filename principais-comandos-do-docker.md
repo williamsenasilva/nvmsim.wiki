@@ -1,17 +1,8 @@
-* **listar containers em execução**
-```
-docker container ls
-docker ps (alias)
-```
-exemplo
-```
-docker container ls
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
-6a74196a27be        01a697fecd4e        "/bin/bash"         14 minutes ago      Up 14 minutes                           vibrant_haibt
+# Imagem
 
-```
+* ## Listar
 
-* **listar imagens**
+* **listar imagens salvas**
 ```
 docker images
 ```
@@ -22,7 +13,8 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 hello-world         latest              4ab4c602aa5e        7 weeks ago         1.84kB
 ```
 
-* **executar uma imagem usando nome e versão (caso não exista localmente então será baixada)**
+* ## Executar
+* **executar via name:version (caso não exista localmente então será baixada)**
 ```
 docker run -ti image_name:version command
 ```
@@ -31,7 +23,7 @@ exemplo
 docker run -ti debian:9.5 /bin/bash
 ```
 
-* **executar uma imagem usando image_id**
+* **executar via image_id**
 ``` 
 docker run -ti image_id /bin/bash
 ```
@@ -41,34 +33,64 @@ docker run -ti image_id /bin/bash
 docker run -v /host_path:container_path -ti image_id /bin/bash
 ```
 
-* **sair de um container**
-```
-Ctrl + p + q
-```
-
-* **voltar para um container**
-```
-docker attach container_id
-```
-
-* **encerrar um container**
-```
-docker stop container_id
-```
-
-* **inicializar um container**
-```
-docker start container_id
-```
-
-* **remover um container** 
-```
-docker rm container_id
-```
-
-* **remover uma imagem**
+* ## Excluir
+* **excluir via image_id**
 ```
 docker rmi image_id
+```
+
+* ## Versionar
+* **versionar via container_id**
+```
+docker commit container_id image_name:version
+```
+exemplo
+```
+docker commit 4eaf629a8cf9 debian/nvmsim:0.1
+```
+
+# Container
+* ## Listar
+* **listar containers ativos**
+```
+docker container ls
+docker ps (alias)
+```
+exemplo
+```
+docker container ls
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+6a74196a27be        01a697fecd4e        "/bin/bash"         14 minutes ago      Up 14 minutes                           vibrant_haibt
+
+* **listar detalhes**
+```
+docker inspect container_id
+```
+exemplo
+```
+docker inspect 20383ea07490
+[
+    {
+        "Id": "20383ea07490450506de5fae2d4e624f119373fae1809819b6ca88bc8b6e8a06",
+        "Created": "2018-10-30T03:19:00.167063252Z",
+        "Path": "/bin/bash",
+        "Args": [],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+```
+
+* **listar consumo**
+```
+docker status container_id
+```
+exemplo
+```
+docker stats 20383ea07490
+CONTAINER ID        NAME                CPU %               MEM USAGE / LIMIT    MEM %               NET I/O             BLOCK I/O           PIDS
+20383ea07490        boring_khorana      0.00%               2.77MiB / 7.699GiB   0.04%               10.2kB / 672B       11.2MB / 0B
 ```
 
 * **listar diferença entre container atual e anterior**
@@ -93,25 +115,37 @@ A /etc/sysctl.d
 A /etc/sysctl.d/README.sysctl
 ```
 
-* **salvar estado do container**
+* ## Inicializar/Finalizar
 ```
-docker commit container_id image_name:version
+* **inicializar via container_id**
 ```
-exemplo
-```
-docker commit 4eaf629a8cf9 debian/nvmsim:0.1
+docker start container_id
 ```
 
-* **rodar uma imagem específica**
+* **finalizar via container_id**
 ```
-docker run -i -t image_name:version /bin/bash
-```
-exemplo 
-```
-docker run -i -t debian/nvmsim:0.1 /bin/bash
+docker stop container_id
 ```
 
-* **rodar um comando no container**
+* ## Conectar/Desconectar
+* **conectar**
+```
+docker attach container_id
+```
+
+* **desconectar**
+```
+Ctrl + p + q
+```
+
+* ## Excluir
+* **excluir via container_id** 
+```
+docker rm container_id
+```
+
+* ## Executar
+* **executar comando via container_id**
 ```
 docker exec container_id coomand
 ```
@@ -122,35 +156,3 @@ UID        PID  PPID  C STIME TTY          TIME CMD
 root         1     0  0 03:19 pts/0    00:00:00 /bin/bash
 root         8     0  0 03:20 ?        00:00:00 ps -ef
 ```
-
-* **listar detalhes do container**
-```
-docker inspect container_id
-```
-exemplo
-```
-docker inspect 20383ea07490
-[
-    {
-        "Id": "20383ea07490450506de5fae2d4e624f119373fae1809819b6ca88bc8b6e8a06",
-        "Created": "2018-10-30T03:19:00.167063252Z",
-        "Path": "/bin/bash",
-        "Args": [],
-        "State": {
-            "Status": "running",
-            "Running": true,
-            "Paused": false,
-            "Restarting": false,
-```
-
-* **listar consumo do container**
-```
-docker status container_id
-```
-exemplo
-```
-docker stats 20383ea07490
-CONTAINER ID        NAME                CPU %               MEM USAGE / LIMIT    MEM %               NET I/O             BLOCK I/O           PIDS
-20383ea07490        boring_khorana      0.00%               2.77MiB / 7.699GiB   0.04%               10.2kB / 672B       11.2MB / 0B
-```
-
