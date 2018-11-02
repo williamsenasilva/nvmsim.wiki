@@ -1,5 +1,10 @@
 Documentação de todo o processo para rodar a aplicação do zero.
 
+#### Git
+Git is a free and open source distributed version control system..
+* [Instalação](instalacao-do-git)
+* [Principais comandos](principais-comandos-do-git)
+
 #### Docker
 Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
 
