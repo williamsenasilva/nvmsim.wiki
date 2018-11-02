@@ -1,4 +1,4 @@
-# Instalar
+# Instalação
 
 * ## Fedora 
 * **instalar a última versão**
@@ -32,7 +32,7 @@ sudo usermod -aG docker $USER
 ```
 Reinicie sua sessão para validar as alterações
 
-# Inicializar
+# Inicialização
 
 * **via systemctl**
 ```
@@ -44,7 +44,7 @@ sudo systemctl start docker
 /etc/init.d/docker start
 ```
 
-# Testar
+# Testes
 
 * **via hello world**
 ```
