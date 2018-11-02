@@ -3,8 +3,8 @@ Documentação de todo o processo para rodar a aplicação do zero.
 #### Docker
 Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
 
-* [Instalação do Docker](instalacao-do-docker)
-* [Principais comandos](docker-principais-comandos)
+* [Instalação](instalacao-do-docker)
+* [Principais comandos](principais-comandos-do-docker)
 
 #### Sniper
 Sniper is a next generation parallel, high-speed and accurate x86 simulator. 
