@@ -61,6 +61,7 @@ exemplo
 docker container ls
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 6a74196a27be        01a697fecd4e        "/bin/bash"         14 minutes ago      Up 14 minutes                           vibrant_haibt
+```
 
 * **listar detalhes**
 ```
@@ -116,7 +117,7 @@ A /etc/sysctl.d/README.sysctl
 ```
 
 * ## Inicializar/Finalizar
-```
+
 * **inicializar via container_id**
 ```
 docker start container_id
