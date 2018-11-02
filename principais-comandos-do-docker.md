@@ -51,7 +51,9 @@ docker run -v /host_path:container_path -ti image_id /bin/bass
 ```
 
 * **sair de um container**
+```
 Tecle **control + p + q**
+```
 
 * **voltar para um container**
 ```
