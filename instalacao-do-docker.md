@@ -1,5 +1,4 @@
 # Instalar
-Processo de instalação em distribuições Linux
 
 * ## Fedora 
 * **instalar a última versão**
@@ -34,7 +33,6 @@ sudo usermod -aG docker $USER
 Reinicie sua sessão para validar as alterações
 
 # Inicializar
-Inicializar a aplicação para testes
 
 * **via systemctl**
 ```
@@ -47,7 +45,7 @@ sudo systemctl start docker
 ```
 
 # Testar
-Como testar se a aplicação está rodando
+
 * **via hello world**
 ```
 sudo docker run hello-world
