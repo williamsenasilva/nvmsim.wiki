@@ -19,6 +19,7 @@ Sniper is a next generation parallel, high-speed and accurate x86 simulator.
 >>>
 * [Como começar](http://snipersim.org/w/Getting_Started)
 * [Forum](http://groups.google.com/group/snipersim)
+* [Manual](http://snipersim.org/documents/sniper-manual.pdf)
 * [Dúvidas frequentes](http://snipersim.org/w/Frequently_Asked_Questions)
 
 * ## PIN
