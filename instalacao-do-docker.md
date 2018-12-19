@@ -32,6 +32,11 @@ sudo usermod -aG docker $USER
 ```
 Reinicie sua sessão para validar as alterações
 
+* **habilitar inicialização no boot**
+```bash
+sudo systemctl enable docker
+```
+
 # Inicialização
 
 * **via systemctl**
