@@ -18,6 +18,26 @@ sudo dnf -y install docker-ce-<VERSION STRING>
 dnf list docker-ce  --showduplicates | sort -r
 ```
 
+* ## Ubuntu
+* **Instalar pacotes para permitir apt via https**
+```bash
+sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
+```
+
+* **Adicionar chave GPG**
+```bash
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
+* **Adicionar repositório**
+```bash
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+```
+
+* **Atualizar repositórios e instalar o Docker**
+```bash
+sudo apt-get update && sudo apt-get install docker-ce
+```
+
 * ## Outras distribuições
 * **Para instalar a última versão**
 ```
@@ -31,11 +51,6 @@ curl -sSL https://get.docker.com | sh
 sudo usermod -aG docker $USER
 ```
 Reinicie sua sessão para validar as alterações
-
-* **habilitar inicialização no boot**
-```bash
-sudo systemctl enable docker
-```
 
 # Inicialização
 
@@ -90,7 +105,6 @@ ps -ef | grep docker
 ```
 uma saída similar a abaixo indica o funcionamento
 ```
-
 root      6766     1  1 20:56 ?        00:00:00 /usr/bin/dockerd
 root      6777  6766  0 20:56 ?        00:00:00 docker-containerd --config /var/run/docker/containerd/containerd.toml
 will      6997  3850  0 20:57 pts/0    00:00:00 grep --color=auto docker
