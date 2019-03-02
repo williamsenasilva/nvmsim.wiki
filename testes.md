@@ -12,8 +12,11 @@
 * [NVMSIM - Ubuntu 18.04 - sniper 7.2 - v1.0.0 - test build 2](nvmsim-ubuntu-18.04-sniper-7.2-v1.0.0-test-build-2)
 
 ## Teste de execução do Sniper
+
+#### rodando
+* [NVMSIM - Debian 9.4 - sniper 7.1 - v2.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.1-v2.0.0-test-run-1)
+* [NVMSIM - Debian 9.4 - sniper 7.2 - v2.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.2-v2.0.0-test-run-1)
+
 #### falha
 * [NVMSIM - Debian 9.4 - sniper 7.1 - v1.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.1-v1.0.0-test-run-1)
 * [NVMSIM - Debian 9.4 - sniper 7.2 - v1.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.2-v1.0.0-test-run-1)
-* [NVMSIM - Debian 9.4 - sniper 7.1 - v2.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.1-v2.0.0-test-run-1)
-* [NVMSIM - Debian 9.4 - sniper 7.2 - v2.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.2-v2.0.0-test-run-1)
