@@ -1,4 +1,6 @@
-**Obs:** Os mesmos programas.c foram testados na máquina host e no container. Ambos terminaram sua execução em menos de 15 minutos. Já quando testados no Sniper foram encerrados de forma forçada após 1h30 de espera.
+**nota 1:** Os mesmos programas.c foram testados na máquina host e no container. Ambos terminaram sua execução em menos de 15 minutos. 
+
+**nota 2:** No período de 1h30 nenhum programa foi finalizado, sendo todos finalizados forçadamente após 1h30.
 
 #### run-sniper-memory-tests.sh
 ```bash
