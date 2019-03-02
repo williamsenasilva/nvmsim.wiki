@@ -1,57 +1,27 @@
 #### Dockerfile
 ```bash
-FROM ubuntu:18.04
-# Add i386 support for support for Pin
-RUN dpkg --add-architecture i386
+FROM debian:9.4
+
+# Update repo list and Install dependencies
 RUN apt-get update && apt-get install -y \
-    python \
-    screen \
-    tmux \
-    binutils \
-    libc6:i386 \
-    libncurses5:i386 \
-    libstdc++6:i386 \
- && rm -rf /var/lib/apt/lists/*
-# For building Sniper
-RUN apt-get update && apt-get install -y \
-    automake \
-    build-essential \
-    curl \
-    wget \
-    libboost-dev \
-    libsqlite3-dev \
-    zlib1g-dev \
-    libbz2-dev \
-    g++-4.8 \
- && rm -rf /var/lib/apt/lists/*
-# For building RISC-V Tools
-RUN apt-get update && apt-get install -y \
-    autoconf \
-    automake \
-    autotools-dev \
-    bc \
-    bison \
-    curl \
-    device-tree-compiler \
-    flex \
-    gawk \
-    gperf \
-    libexpat-dev \
-    libgmp-dev \
-    libmpc-dev \
-    libmpfr-dev \
-    libtool \
-    libusb-1.0-0-dev \
-    patchutils \
-    pkg-config \
-    texinfo \
-    zlib1g-dev \
- && rm -rf /var/lib/apt/lists/*
-# Helper utilities
-RUN apt-get update && apt-get install -y \
-    gdb \
+    g++ \
+    g++-6-multilib \
     git \
- && rm -rf /var/lib/apt/lists/*
+    lib32z1-dev \
+    libboost-dev \
+    libbz2-dev \
+    libc6-dev-i386 \
+    libsqlite3-dev \
+    make \
+    python \
+    valgrind \
+    wget 
+
+# Install helper utilities
+RUN apt-get install -y \
+    procps \
+    vim \
+    emacs
 
 ADD vendor/pinplay-drdebug-3.5-pin-3.5-97503-gac534ca30-gcc-linux.tar.bz2 /opt
 ADD vendor/sniper-7.2.tgz /opt
