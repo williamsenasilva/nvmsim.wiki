@@ -30,5 +30,11 @@ A Binary Instrumentation Tool
 * [Downloads](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads)
 * [Guia do usuário](https://software.intel.com/sites/landingpage/pintool/docs/97619/Pin/html/)
 
+* ## Testes
+>>>
+Documentação dos testes realizados
+>>>
+* [Testes](testes)
+
 * ## Links úteis
 * [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
