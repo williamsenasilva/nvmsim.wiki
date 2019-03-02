@@ -1,4 +1,4 @@
-**Dockerfile**
+#### Dockerfile
 ```bash
 FROM debian:9.4
 
@@ -41,7 +41,7 @@ WORKDIR /nvmsim
 ENTRYPOINT ["/bin/bash"]
 ```
 
-**saída**
+#### saída
 ```bash
 [william@odysseuss nvmsim]$ docker build . -t nvmsim/debian-9.4-sniper-7.2:1.0.0 -f Dockerfile-debian-9.4-sniper-7.2
 Sending build context to Docker daemon  177.7MB
