@@ -11,7 +11,7 @@
 * [NVMSIM - Ubuntu 18.04 - sniper 7.2 - v1.0.0 - test build 1](nvmsim-ubuntu-18.04-sniper-7.2-v1.0.0-test-build-1)
 * [NVMSIM - Ubuntu 18.04 - sniper 7.2 - v1.0.0 - test build 2](nvmsim-ubuntu-18.04-sniper-7.2-v1.0.0-test-build-2)
 * [NVMSIM - Fedora 28 - sniper 7.1 - host - test build 1](nvmsim-fedora-28-sniper-7.1-host-test-build-1)
-* [NVMSIM - Fedora 28 - sniper 7.2 - host - test build 1](nvmsim-fedora-28-sniper-7.1-host-test-build-1)
+* [NVMSIM - Fedora 28 - sniper 7.2 - host - test build 1](nvmsim-fedora-28-sniper-7.2-host-test-build-1)
 
 ## Teste de execução do Sniper
 
