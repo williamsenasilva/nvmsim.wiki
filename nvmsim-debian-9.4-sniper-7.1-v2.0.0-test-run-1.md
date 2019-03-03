@@ -1,3 +1,5 @@
+**nota 1:** Alguns programas foram finalizados forçadamente. Os que foram finalizados normalmente apresentaram erros do tipo **Internal exception: Segmentation fault. Access Address = 0x10**.
+
 #### Dockerfile
 ```bash
 FROM debian:9.4
