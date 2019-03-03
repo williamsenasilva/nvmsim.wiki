@@ -19,3 +19,4 @@
 * [NVMSIM - Debian 9.4 - sniper 7.1 - v2.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.1-v2.0.0-test-run-1)
 * [NVMSIM - Debian 9.4 - sniper 7.2 - v2.0.0 - test run 1](nvmsim-debian-9.4-sniper-7.2-v2.0.0-test-run-1)
 * [NVMSIM - Debian 9.4 - sniper 7.1 - virtualbox - test run 1](nvmsim-debian-9.4-sniper-7.1-virtualbox-test-run-1)
+* [NVMSIM - Debian 9.4 - sniper 7.2 - virtualbox - test run 1](nvmsim-debian-9.4-sniper-7.2-virtualbox-test-run-1)
