@@ -24,5 +24,7 @@
 * [NVMSIM - Debian 9.4 - sniper 7.2 - virtualbox - test run 1](nvmsim-debian-9.4-sniper-7.2-virtualbox-test-run-1)
 
 #### todo
-* [Instalar e testar o Sniper 7.1 no host]
-* [Instalar e testar o Sniper 7.2 no host]
+1. Instalar e testar o Sniper 7.1 no host
+2. Instalar e testar o Sniper 7.2 no host
+3. Instalar e testar o Sniper 7.1 no Ubuntu 18.04 via Docker
+4. Instalar e testar o Sniper 7.2 no Ubuntu 18.04 via Docker
