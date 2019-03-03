@@ -77,3 +77,8 @@ WORKDIR /nvmsim
 
 ENTRYPOINT ["/bin/bash"]
 ```
+
+#### saída
+```bash
+
+```
