@@ -1,3 +1,5 @@
+**nota 1**: Alguns programas demoraram tiveram finalização forçada. Todos os demais geraram o erro **Internal exception: Segmentation fault. Access Address = 0x10**.
+
 #### saída
 ```
 root@nvmsim-debian-9:/nvmsim/shared# . run-sniper-memory-tests.sh 
