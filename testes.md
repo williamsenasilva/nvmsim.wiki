@@ -35,9 +35,3 @@
 #### VirtualBox - Debian 9.4
 * [VirtualBox - Debian 9.4 - sniper 7.1 - pinplay 3.5 - test run 1](docker-debian-9.4-sniper-7.1-pinplay-3.5-test-run-1)
 * [VirtualBox - Debian 9.4 - sniper 7.2 - pinplay 3.5 - test run 1](docker-debian-9.4-sniper-7.2-pinplay-3.5-test-run-1)
-
-# Pendente
-1. **Instalar e testar o Sniper 7.1 no server** 
-2. **Instalar e testar o Sniper 7.2 no server**
-3. **Instalar e testar o Sniper 7.1 no Ubuntu 18.04 via Docker**
-4. **Instalar e testar o Sniper 7.2 no Ubuntu 18.04 via Docker**
