@@ -1,7 +1,5 @@
 # Testes de build: imagem linux + pacotes + instalação do Sniper + teste do Sniper
 
-## Sucesso
-
 #### Docker - Debian 9.4
 * [Docker - Debian 9.4 - sniper 7.1 - pin 3.7 - test build 1](docker-debian-9.4-sniper-7.1-pin-3.7-test-build-1)
 * [Docker - Debian 9.4 - sniper 7.2 - pin 3.7 - test build 1](docker-debian-9.4-sniper-7.2-pin-3.7-test-build-1)
