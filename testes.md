@@ -16,9 +16,7 @@
 
 #### Docker - Debian 9.4
 * [Docker - Ubuntu 18.04 - sniper 7.1 - pinplay 3.5 - test build 1](docker-ubuntu-18.04-sniper-7.1-pinplay-3.5-test-build-1)
-* [Docker - Ubuntu 18.04 - sniper 7.1 - pinplay 3.5 - test build 2](docker-ubuntu-18.04-sniper-7.1-pinplay-3.5-test-build-2)
 * [Docker - Ubuntu 18.04 - sniper 7.2 - pinplay 3.5 - test build 1](docker-ubuntu-18.04-sniper-7.2-pinplay-3.5-test-build-1)
-* [Docker - Ubuntu 18.04 - sniper 7.2 - pinplay 3.5 - test build 2](docker-ubuntu-18.04-sniper-7.2-pinplay-3.5-test-build-2)
 
 #### Docker - Ubuntu 18.04
 * [Docker - Fedora 28 - sniper 7.1 - server - test build 1](server-fedora-28-sniper-7.1-pinplay-3.5-test-build-1)
