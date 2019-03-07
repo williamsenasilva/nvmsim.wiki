@@ -15,7 +15,7 @@
 * ERRO [Docker - Ubuntu 18.04 - sniper 7.2 - pinplay 3.5 - test build 1](docker-ubuntu-18.04-sniper-7.2-pinplay-3.5-test-build-1)
 
 #### VirtualBox - Debian 9.4
-* LOG PENDENTE [VirtualBox - Debian 9.4 - sniper 7.1 - pin 3.7 - test build 1](virtualbox-debian-9.4-sniper-7.1-pin-3.7-test-build-1)
+* OK [VirtualBox - Debian 9.4 - sniper 7.1 - pin 3.7 - test build 1](virtualbox-debian-9.4-sniper-7.1-pin-3.7-test-build-1)
 * OK [VirtualBox - Debian 9.4 - sniper 7.2 - pin 3.7 - test build 1](virtualbox-debian-9.4-sniper-7.2-pin-3.7-test-build-1)
 * LOG PENDENTE [VirtualBox - Debian 9.4 - sniper 7.1 - pinplay 3.5 - test build 1](virtualbox-debian-9.4-sniper-7.1-pinplay-3.5-test-build-1)
 * LOG PENDENTE [VirtualBox - Debian 9.4 - sniper 7.2 - pinplay 3.5 - test build 1](virtualbox-debian-9.4-sniper-7.2-pinplay-3.5-test-build-1)
