@@ -50,3 +50,5 @@ running  01-a  ...
 [SNIPER] Elapsed time: 35220.99 seconds
 ^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C
 ```
+
+#### Sniper logs: [ubuntu-18.04-sniper-7.2-pin-3.7.zip](uploads/3e73f6f91005facbdc02fddcbaaaae01/ubuntu-18.04-sniper-7.2-pin-3.7.zip) 
