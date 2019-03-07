@@ -175,3 +175,5 @@ KeyboardInterrupt
 running  05  ... done
 root@a8f6c4119824:/nvmsim# 
 ```
+
+#### Sniper logs: [debian-9.4-sniper-7.2-pin-3.7.zip](uploads/13045bbeba6824c56a2cb49a349a2862/debian-9.4-sniper-7.2-pin-3.7.zip)
