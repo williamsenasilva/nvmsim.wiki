@@ -269,3 +269,5 @@ Backtrace:
 running  05  ... done
 root@7a5a94805d99:/nvmsim# 
 ```
+
+#### Sniper logs: [ubuntu-18.04-sniper-7.1-pin-3.7.zip](uploads/729a320b45dd0e10f74aac37783583a6/ubuntu-18.04-sniper-7.1-pin-3.7.zip)
