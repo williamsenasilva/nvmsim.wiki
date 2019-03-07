@@ -269,3 +269,5 @@ Backtrace:
 running  05  ... done
 root@547eafc272e9:/nvmsim# 
 ```
+
+#### Sniper logs: [debian-9.4-sniper-7.1-pinplay-3.5.zip](uploads/f2dbec3302bd792c27e48bd924cbacd5/debian-9.4-sniper-7.1-pinplay-3.5.zip)
