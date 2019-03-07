@@ -1,3 +1,5 @@
+download logs: [debian-9.4-sniper-7.1-pin-3.7.zip](uploads/39a52d08e08817d7692c0a6b7e7a3dc7/debian-9.4-sniper-7.1-pin-3.7.zip)
+
 #### run-sniper-memory-tests.sh
 ```bash
 #!/bin/bash
