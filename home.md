@@ -33,7 +33,8 @@ A Binary Instrumentation Tool
 >>>
 Documentação dos testes realizados
 >>>
-* [Testes](testes)
+* [Testes de instalação do Sniper](tests-build-sniper)
+* [Testes de execução de binários no Sniper](tests-run-sniper)
 
 # Links úteis
 * [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
