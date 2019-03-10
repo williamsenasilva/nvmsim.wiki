@@ -23,3 +23,6 @@
 * ERRO [VirtualBox - Debian 9.4 - sniper 7.1 - pinplay 3.5 - test run 1](virtualbox-debian-9.4-sniper-7.1-pinplay-3.5-test-run-1)
 * ERRO [VirtualBox - Debian 9.4 - sniper 7.2 - pinplay 3.5 - test run 1](virtualbox-debian-9.4-sniper-7.2-pinplay-3.5-test-run-1)
 
+#### Server - Debian 9.4
+* ERRO [Server - Debian 9.4 - sniper 7.1 - pinplay 3.5 - test run 1](server-debian-9.4-sniper-7.1-pinplay-3.5-test-run-1)
+* ERRO [Server - Debian 9.4 - sniper 7.2 - pinplay 3.5 - test run 1](server-debian-9.4-sniper-7.2-pinplay-3.5-test-run-1)
