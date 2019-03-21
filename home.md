@@ -22,11 +22,11 @@ Sniper is a next generation parallel, high-speed and accurate x86 simulator.
 * [Dúvidas frequentes](http://snipersim.org/w/Frequently_Asked_Questions)
 * [Principais comandos](principais-comandos)
 
-# PIN
+# PINPLAY
 >>>
 A Binary Instrumentation Tool
 >>>
-* [Downloads](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads)
+* [Downloads](https://software.intel.com/en-us/protected-download/366522/366520/)
 * [Guia do usuário](https://software.intel.com/sites/landingpage/pintool/docs/97619/Pin/html/)
 
 # Testes
@@ -35,6 +35,7 @@ Documentação dos testes realizados
 >>>
 * [Testes de instalação do Sniper](tests-build-sniper)
 * [Testes de execução de binários no Sniper](tests-run-sniper)
+* [Testes de instalação do SPEC CPU2006](tests-spec-cpu2006-installation)
 
 # Links úteis
 * [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
