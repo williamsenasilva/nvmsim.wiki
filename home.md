@@ -22,7 +22,7 @@ Sniper is a next generation parallel, high-speed and accurate x86 simulator.
 * [Dúvidas frequentes](http://snipersim.org/w/Frequently_Asked_Questions)
 * [Principais comandos](principais-comandos)
 
-# PINPLAY
+# PinPlay
 >>>
 A Binary Instrumentation Tool
 >>>
