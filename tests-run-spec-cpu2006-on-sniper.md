@@ -237,5 +237,6 @@ u=165.55  s=17.96  cu=6.49  cs=1.72  scripts=190  tests=28301
 [SNIPER] Elapsed time: 1998.00 seconds
 running   ... done
 root@54d7fcb39ee2:/nvmsim# 
-
 ```
+
+#### logd do sniper: [logs.zip](uploads/785f248e5a6be4ce150c0ecce8e3dd4b/logs.zip)
