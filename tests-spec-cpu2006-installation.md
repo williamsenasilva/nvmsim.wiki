@@ -378,7 +378,7 @@ root@fb722a23170c:/opt/spec_cpu2006# find / -iname gfortran
 root@fb722a23170c:/opt/spec_cpu2006# vim /opt/spec_cpu2006/config/linux64-amd64-gcc63.cfg 
 ```
 dentro do arquivo insira o conteúdo abaixo
-```bash
+```conf
 # This is a sample config file. It was tested with:
 #
 #      Compiler name/version:       [gcc, 6.3]
