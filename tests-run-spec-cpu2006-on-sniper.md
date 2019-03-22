@@ -239,4 +239,4 @@ running   ... done
 root@54d7fcb39ee2:/nvmsim# 
 ```
 
-#### logd do sniper: [logs.zip](uploads/785f248e5a6be4ce150c0ecce8e3dd4b/logs.zip)
+#### logs do Sniper: [logs.zip](uploads/785f248e5a6be4ce150c0ecce8e3dd4b/logs.zip)
