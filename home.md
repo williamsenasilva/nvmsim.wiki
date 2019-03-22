@@ -36,6 +36,7 @@ Documentação dos testes realizados
 * [Testes de instalação do Sniper](tests-build-sniper)
 * [Testes de execução de binários no Sniper](tests-run-sniper)
 * [Testes de instalação do SPEC CPU2006](tests-spec-cpu2006-installation)
+* [Testes de execução de binários do SPEC CPU2006 no Sniper](tests-run-spec-cpu2006-on-sniper)
 
 # Links úteis
 * [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
