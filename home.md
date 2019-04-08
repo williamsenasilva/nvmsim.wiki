@@ -29,7 +29,7 @@ A Binary Instrumentation Tool
 * [Downloads](https://software.intel.com/en-us/protected-download/366522/366520/)
 * [Guia do usuário](https://software.intel.com/sites/landingpage/pintool/docs/97619/Pin/html/)
 
-# Spec
+# SPEC CPU 2006
 >>>
 The SPEC CPU® 2006 benchmark is SPEC's industry-standardized, CPU-intensive benchmark suite, stressing a system's processor, memory subsystem and compiler.
 >>>
