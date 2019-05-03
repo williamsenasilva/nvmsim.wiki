@@ -34,8 +34,8 @@ A Binary Instrumentation Tool
 NVMain - An Architectural Level Main Memory Simulator
 for Emerging Non-Volatile Memories
 >>>
-* [Instalação](instalacao-do-spec-cpu2006)
-* [Documentação oficial](https://www.spec.org/cpu2006/Docs/)
+* [Instalação](instalacao-do-nvmain)
+* [Documentação oficial](https://bitbucket.org/mrp5060/nvmain/src/default/README)
 
 # SPEC CPU 2006
 >>>
