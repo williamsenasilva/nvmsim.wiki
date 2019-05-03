@@ -52,6 +52,8 @@ Documentação dos testes realizados
 * [Testes de execução de binários no Sniper](tests-run-sniper)
 * [Testes de instalação do SPEC CPU2006](tests-spec-cpu2006-installation)
 * [Testes de execução de binários do SPEC CPU2006 no Sniper](tests-run-spec-cpu2006-on-sniper)
+* [Testes de execução do NVMain](tests-run-nvmain)
+* [Testes de execução do NVMain no Sniper](tests-run-nvmain-on-sniper)
 
 # Links úteis
 * [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
