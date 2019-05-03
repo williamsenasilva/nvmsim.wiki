@@ -29,12 +29,20 @@ A Binary Instrumentation Tool
 * [Downloads](https://software.intel.com/en-us/protected-download/366522/366520/)
 * [Guia do usuário](https://software.intel.com/sites/landingpage/pintool/docs/97619/Pin/html/)
 
+# NVMain
+>>>
+NVMain - An Architectural Level Main Memory Simulator
+for Emerging Non-Volatile Memories
+>>>
+* [Instalação](instalacao-do-spec-cpu2006)
+* [Documentação oficial](https://www.spec.org/cpu2006/Docs/)
+
 # SPEC CPU 2006
 >>>
 The SPEC CPU® 2006 benchmark is SPEC's industry-standardized, CPU-intensive benchmark suite, stressing a system's processor, memory subsystem and compiler.
 >>>
-* [Instalação](instalacao-do-spec-cpu2006)
-* [Documentação oficial](https://www.spec.org/cpu2006/Docs/)
+* [Instalação](instalacao-do-nvmain)
+* [Documentação oficial](https://bitbucket.org/mrp5060/nvmain/src/default/)
 
 # Testes
 >>>
