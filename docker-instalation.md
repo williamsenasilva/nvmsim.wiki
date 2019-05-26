@@ -1,6 +1,4 @@
-# Instalação
-
-* ## Fedora 
+# Instalação - Fedora 
 * #### instalar a última versão
 ```bash
 sudo dnf -y install dnf-plugins-core
@@ -18,7 +16,7 @@ sudo dnf -y install docker-ce-<VERSION STRING>
 dnf list docker-ce  --showduplicates | sort -r
 ```
 
-* ## Ubuntu
+# Instalação - Ubuntu
 * #### Instalar pacotes para permitir apt via https
 ```bash
 sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
@@ -38,13 +36,13 @@ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubun
 sudo apt-get update && sudo apt-get install docker-ce
 ```
 
-* ## Outras distribuições
+# Outras distribuições
 * #### Para instalar a última versão
 ```bash
 curl -sSL https://get.docker.com | sh
 ```
 
-# Pós instalação
+# Configuração
 
 * #### remover necessidade do sudo
 ```bash
@@ -57,16 +55,10 @@ Reinicie sua sessão para validar as alterações
 sudo systemctl enable docker
 ```
 
-# Inicialização
+* #### Inicialização
 
-* #### via systemctl
 ```bash
 sudo systemctl start docker
-```
-
-* #### via init.d
-```bash
-/etc/init.d/docker start
 ```
 
 # Testes
