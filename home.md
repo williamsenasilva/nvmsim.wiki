@@ -6,7 +6,9 @@ Git is a free and open source distributed version control system
 # Docker
 Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
 * [Instalação](docker-instalation)
-* [Principais comandos](principais-comandos-do-docker)
+* [Instalação do Docker Compose](docker-compose-instalation)
+* [Principais comandos](docker-main-commands)
+* [Publicar imagem no Docker Hub](docker-hub-push-image)
 
 # Sniper
 Sniper is a next generation parallel, high-speed and accurate x86 simulator. 
