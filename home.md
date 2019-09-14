@@ -1,17 +1,23 @@
 # Git 
-Git is a free and open source distributed version control system 
+>>>
+Git é um sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software, mas pode ser usado para registrar o histórico de edições de qualquer tipo de arquivo.
+>>>
 * [Instalação](instalacao-do-git)
 * [Principais comandos](principais-comandos-do-git)
 
 # Docker
-Docker provides a way to run applications securely isolated in a container, packaged with all its dependencies and libraries.
+>>>
+Docker é uma tecnologia de software que fornece contêineres, promovido pela empresa Docker, Inc. O Docker fornece uma camada adicional de abstração e automação de virtualização de nível de sistema operacional no Windows e no Linux.
+>>>
 * [Instalação](docker-instalation)
 * [Instalação do Docker Compose](docker-compose-instalation)
 * [Principais comandos](docker-main-commands)
 * [Publicar imagem no Docker Hub](docker-hub-push-image)
 
 # Sniper
-Sniper is a next generation parallel, high-speed and accurate x86 simulator. 
+>>>
+Sniper é um simulador multi-core de arquiteturas de hardware. Ele é utilizado para simulação de processadores multi-core x86, em alto nível de abstração. Nele o tempo de execução obtido por simulação não corresponde ao tempo existente no mundo real, nem o processador simulado corresponde ao processador da máquina onde está sendo realizada a simulação.
+>>>
 * [Como começar](http://snipersim.org/w/Getting_Started)
 * [Forum](http://groups.google.com/group/snipersim)
 * [Manual](http://snipersim.org/documents/sniper-manual.pdf)
@@ -24,8 +30,9 @@ A Binary Instrumentation Tool
 * [Guia do usuário](https://software.intel.com/sites/landingpage/pintool/docs/97619/Pin/html/)
 
 # NVMain
-NVMain - An Architectural Level Main Memory Simulator
-for Emerging Non-Volatile Memories
+>>>
+NVMain é um simulador de memória que suporta tecnologias DRAM e NVM. Para DRAM segue a mesma abordagem de outros simuladores específicos de DRAM. Para NVM, além da modelagem de parâmetros de temporização e potência, modela características específicas como resistência e alta energia de gravação.
+>>>
 * [Instalação](instalacao-do-nvmain)
 * [Documentação oficial](https://bitbucket.org/mrp5060/nvmain/src/default/README)
 
