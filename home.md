@@ -56,5 +56,10 @@ Documentação dos testes realizados
 * [Testes de execução do NVMain](tests-run-nvmain)
 * [Testes de execução do NVMain no Sniper](tests-run-nvmain-on-sniper)
 
+## Alterações
+Partes do código alteradas
+* [Alterações no código fonte do Sniper](sniper-changelog)
+* [Alterações no código fonte do NVMain](nvmain-changelog)
+
 ## Links úteis
 * [Markdown](https://docs.gitlab.com/ee/user/markdown.html)
