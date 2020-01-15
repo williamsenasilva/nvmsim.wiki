@@ -175,7 +175,7 @@ SubsecondTime DramPerfModelNVM::getAccessLatency(SubsecondTime pkt_time, UInt64 
 ## Modificado
 
 #### sniper-7.2/common/performance_model/dram_perf_model.cc
-Para incluir memória NVM de **dram_perf_model_nvm.h**. Foram adicionado os trechos abaixo
+Para incluir memória NVM de **dram_perf_model_nvm.h** foram adicionado os trechos abaixo
 ```cpp
    ...
    #include "dram_perf_model_nvm.h"
