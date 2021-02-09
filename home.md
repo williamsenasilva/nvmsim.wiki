@@ -55,6 +55,7 @@ Documentação dos testes realizados
 * [Testes de execução de binários do SPEC CPU2006 no Sniper](tests-run-spec-cpu2006-on-sniper)
 * [Testes de execução do NVMain](tests-run-nvmain)
 * [Testes de execução do NVMain no Sniper](tests-run-nvmain-on-sniper)
+* [Teste de benchmark no Sniper](tests-run-benchmarks-on-sniper)
 
 ## Alterações
 Partes do código alteradas
