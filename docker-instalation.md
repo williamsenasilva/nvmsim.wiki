@@ -19,21 +19,21 @@ dnf list docker-ce  --showduplicates | sort -r
 # Instalação - Ubuntu
 * #### Instalar pacotes para permitir apt via https
 ```bash
-sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
+sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
 ```
 
 * #### Adicionar chave GPG
 ```bash
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
 ```
 * #### Adicionar repositório
 ```bash
-sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
 
 * #### Atualizar repositórios e instalar o Docker
 ```bash
-sudo apt-get update && sudo apt-get install docker-ce
+sudo apt-get update && sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 
 # Outras distribuições
