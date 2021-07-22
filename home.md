@@ -58,6 +58,13 @@ Documentação dos testes realizados
 * [Testes de execução do NVMain no Sniper](tests-run-nvmain-on-sniper)
 * [Teste de benchmark no Sniper](tests-run-benchmarks-on-sniper)
 
+## Útil
+Ferramentas úteis 
+
+#### Screen
+Gerenciador de sessões de terminal
+* [Configuração](config-screen)
+
 ## Alterações
 Partes do código alteradas
 * [Alterações no código fonte do Sniper](sniper-changelog)
