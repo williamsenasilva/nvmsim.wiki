@@ -1,3 +1,4 @@
+```log
 (nvmsim) [william@blade nvmsim]$ python tools/generate-graph.py /home/william/workspace/wss/ufabc/nvmsim/doc/logs/simulations
 BENCHMARK: astar | MEMORY: 2DRAM
 │
@@ -1373,3 +1374,4 @@ BENCHMARK: xalancbmk | MEMORY: STTRAM
       ├── list: [43.9, 44.02, 44.55, 45.25, 43.66, 44.37, 44.84, 43.56, 44.16, 43.92]
       ├── mean: 44.22
       └── err : 0.62
+```
