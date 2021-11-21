@@ -47,6 +47,10 @@ The SPEC CPU® 2006 benchmark is SPEC's industry-standardized, CPU-intensive ben
 * [Instalação](instalacao-do-nvmain)
 * [Documentação oficial](https://bitbucket.org/mrp5060/nvmain/src/default/)
 
+## Logs
+Logs das simulações realizadas
+* [Log da geração dos gráficos de tempo e latência](logs-generate-graphs)
+
 ## Testes
 Documentação dos testes realizados
 * [Testes de instalação do Sniper](tests-build-sniper)
