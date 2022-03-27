@@ -61,6 +61,7 @@ Documentação dos testes realizados
 * [Testes de execução do NVMain](tests-run-nvmain)
 * [Testes de execução do NVMain no Sniper](tests-run-nvmain-on-sniper)
 * [Teste de benchmark no Sniper](tests-run-benchmarks-on-sniper)
+* [Teste de mapeamento com memória DRAM e NVM](tests-mapping-with-dram-and-nvm)
 
 ## Útil
 Ferramentas úteis 
