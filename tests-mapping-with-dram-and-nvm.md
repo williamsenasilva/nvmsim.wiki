@@ -112,4 +112,11 @@ realtime =none                   extsz=4096   blocks=0, rtextents=0
 
 [william@blackpanther c]$ sudo mount -t xfs -o dax /dev/sdb /mnt/pendrive/ -o umask=000
 mount: /mnt/pendrive: tipo de sistema de arquivos incorreto, opção inválida, superbloco inválido em /dev/sdb, página de código ou programa auxiliar faltando ou outro erro.
+
+[william@blackpanther mnt]$ sudo fdisk -l
+Disco /dev/sdb: 3,75 GiB, 4026531840 bytes, 7864320 setores
+Modelo de disco: UDisk           
+Unidades: setor de 1 * 512 = 512 bytes
+Tamanho de setor (lógico/físico): 512 bytes / 512 bytes
+Tamanho E/S (mínimo/ótimo): 512 bytes / 512 bytes
 ```
