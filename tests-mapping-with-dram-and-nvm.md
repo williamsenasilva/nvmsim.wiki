@@ -133,7 +133,7 @@ Vulnerabilidades:
   Tsx async abort:            Not affected
 ```
 
-#### Testes no disco (SSD)
+#### Testes no disco (SSD) - TODO: refazer
 ```bash
 william@blackpanther c]$ pwd
 /home/william/workspace/knowledge/src/c
@@ -155,7 +155,7 @@ user	0m50,239s
 sys	1m36,222s
 ```
 
-#### Testes no pendrive (Fat)
+#### Testes no pendrive (Fat) - TODO: refazer
 ```bash
 [william@blackpanther c]$ sudo mount /dev/sdb /mnt/pendrive/ -o umask=000
 [william@blackpanther c]$ cp my-example-mmap.c /mnt/pendrive/
@@ -181,7 +181,7 @@ user	0m49,463s
 sys	1m34,583s
 ```
 
-#### Testes no pendrive (xfs)
+#### Testes no pendrive (xfs) - TODO: concluir
 ```bash
 [william@blackpanther c]$ sudo umount /mnt/pendrive/
 [william@blackpanther c]$ sudo mkfs -t xfs -f /dev/sdb 
