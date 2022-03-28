@@ -49,6 +49,8 @@ Vulnerabilidades:
 
 #### SSD
 ```bash
+william@blackpanther c]$ pwd
+/home/william/workspace/knowledge/src/c
 time ./test 30
 ...
 31457272/31457280 - pos[6617852] = !
