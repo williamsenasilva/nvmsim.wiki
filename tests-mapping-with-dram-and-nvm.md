@@ -49,68 +49,28 @@ Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtr
 
 #### Teste no disco
 ```bash
-williamsena@node05:~/workspace/c_programs/real_persistent_memory$ time ./test 90
-...
-94371820/94371840 - pos[32918567] = (
-94371821/94371840 - pos[51741722] = !
-94371822/94371840 - pos[52515445] = 8
-94371823/94371840 - pos[11812498] = e
-94371824/94371840 - pos[27621703] = \
-94371825/94371840 - pos[60448183] = x
-94371826/94371840 - pos[81023169] = Z
-94371827/94371840 - pos[19529541] = t
-94371828/94371840 - pos[72137105] = Y
-94371829/94371840 - pos[40693569] = f
-94371830/94371840 - pos[38434135] = }
-94371831/94371840 - pos[68253219] = u
-94371832/94371840 - pos[78951787] = N
-94371833/94371840 - pos[29139600] = U
-94371834/94371840 - pos[88651323] = t
-94371835/94371840 - pos[66375199] = .
-94371836/94371840 - pos[22379488] = 8
-94371837/94371840 - pos[28379767] = ]
-94371838/94371840 - pos[14937235] = !
-94371839/94371840 - pos[40710419] = =
-94371840/94371840 - pos[77341134] = '
-[INFO ] time spent: 296.900993s
+williamsena@node05:~/workspace/c_programs/real_persistent_memory$  make
+gcc test-mmap.c -g -O0 -o test
+williamsena@node05:~/workspace/c_programs/real_persistent_memory$ time ./test 180
+[INFO ] time spent: 5.857342s | sum: 12724937240
 
-real	6m14.416s
-user	0m43.568s
-sys	4m13.667s
+real	0m6.497s
+user	0m6.431s
+sys	0m0.060s
+
 ```
 
 #### Testes na NVM
 ```bash
-williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ pwd
-/mnt/nvram0/william/real_persistent_memory
-williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ time ./test 90
-...
-94371820/94371840 - pos[85534009] = !
-94371821/94371840 - pos[65834371] = o
-94371822/94371840 - pos[62858541] = !
-94371823/94371840 - pos[88387636] = Q
-94371824/94371840 - pos[49491174] = $
-94371825/94371840 - pos[80567649] = w
-94371826/94371840 - pos[31661687] = O
-94371827/94371840 - pos[55328950] = !
-94371828/94371840 - pos[92431565] = L
-94371829/94371840 - pos[80943831] = !
-94371830/94371840 - pos[18371500] = =
-94371831/94371840 - pos[28553071] = *
-94371832/94371840 - pos[73426027] = X
-94371833/94371840 - pos[19238616] = !
-94371834/94371840 - pos[9637725] = L
-94371835/94371840 - pos[34034551] = K
-94371836/94371840 - pos[32363529] = w
-94371837/94371840 - pos[52159944] = !
-94371838/94371840 - pos[44941995] = |
-94371839/94371840 - pos[57480475] = !
-94371840/94371840 - pos[66625341] = }
-[INFO ] time spent: 332.375155s
+williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ make
+gcc test-mmap.c -g -O0 -o test
+williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ time ./test 180
+[INFO ] time spent: 5.886666s | sum: 12724981762
 
-real	6m9.768s
-user	0m45.213s
-sys	4m47.502s
+real	0m6.545s
+user	0m6.480s
+sys	0m0.064s
+williamsena@node05:/mnt/nvram0/william/real_persistent_memory$
 ```
 
 ## Testes no host local
