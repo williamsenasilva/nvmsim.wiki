@@ -94,3 +94,22 @@ real	4m25,798s
 user	0m49,463s
 sys	1m34,583s
 ```
+
+#### Pendrive (xfs)
+```bash
+[william@blackpanther c]$ sudo umount /mnt/pendrive/
+[william@blackpanther c]$ sudo mkfs -t xfs -f /dev/sdb 
+meta-data=/dev/sdb               isize=512    agcount=4, agsize=245760 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=0
+         =                       reflink=1    bigtime=0 inobtcount=0
+data     =                       bsize=4096   blocks=983040, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1
+log      =internal log           bsize=4096   blocks=2560, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+
+[william@blackpanther c]$ sudo mount -t xfs -o dax /dev/sdb /mnt/pendrive/ -o umask=000
+mount: /mnt/pendrive: tipo de sistema de arquivos incorreto, opção inválida, superbloco inválido em /dev/sdb, página de código ou programa auxiliar faltando ou outro erro.
+```
