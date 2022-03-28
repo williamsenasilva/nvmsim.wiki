@@ -58,6 +58,12 @@ real	0m6.497s
 user	0m6.431s
 sys	0m0.060s
 
+williamsena@node05:~/workspace/c_programs/real_persistent_memory$ time ./test 360
+[INFO ] time spent: 12.594929s | sum: 25448972047
+
+real	0m13.780s
+user	0m13.686s
+sys	0m0.088s
 ```
 
 #### Testes na NVM
@@ -70,7 +76,13 @@ williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ time ./test 180
 real	0m6.545s
 user	0m6.480s
 sys	0m0.064s
-williamsena@node05:/mnt/nvram0/william/real_persistent_memory$
+
+williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ time ./test 360
+[INFO ] time spent: 12.584353s | sum: 25449469722
+
+real	0m13.796s
+user	0m13.714s
+sys	0m0.080s
 ```
 
 ## Testes no host local
