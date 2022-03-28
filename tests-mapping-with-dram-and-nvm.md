@@ -51,7 +51,7 @@ Vulnerabilidades:
 ```bash
 william@blackpanther c]$ pwd
 /home/william/workspace/knowledge/src/c
-time ./test 30
+william@blackpanther c]$ time ./test 30
 ...
 31457272/31457280 - pos[6617852] = !
 31457273/31457280 - pos[13985905] = !
@@ -67,5 +67,30 @@ time ./test 30
 real	4m37,205s
 user	0m50,239s
 sys	1m36,222s
+```
 
+#### Pendrive (Fat)
+```bash
+[william@blackpanther c]$ sudo mount /dev/sdb /mnt/pendrive/ -o umask=000
+[william@blackpanther c]$ cp my-example-mmap.c /mnt/pendrive/
+[william@blackpanther c]$ cd /mnt/pendrive/
+[william@blackpanther pendrive]$ gcc my-example-mmap.c -o test
+[william@blackpanther pendrive]$ time ./test 30
+...
+31457270/31457280 - pos[22538223] = )
+31457271/31457280 - pos[25132718] = 5
+31457272/31457280 - pos[306168] = b
+31457273/31457280 - pos[3498334] = w
+31457274/31457280 - pos[12356339] = !
+31457275/31457280 - pos[19258502] = _
+31457276/31457280 - pos[23985435] = X
+31457277/31457280 - pos[2076341] = !
+31457278/31457280 - pos[13310642] = !
+31457279/31457280 - pos[3805329] = !
+31457280/31457280 - pos[9561718] = !
+[INFO ] time spent: 143.874058s
+
+real	4m25,798s
+user	0m49,463s
+sys	1m34,583s
 ```
