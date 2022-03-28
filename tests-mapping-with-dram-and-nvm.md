@@ -45,7 +45,6 @@ Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtr
                                  f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm
                                  _total cqm_mbm_local wbnoinvd dtherm ida arat pln pts avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcn
                                  tdq rdpid md_clear pconfig flush_l1d arch_capabilities
-williamsena@node05:~/workspace/c_programs/real_persistent_memory$ 
 ``` 
 
 #### Teste no disco
@@ -82,7 +81,36 @@ sys	4m13.667s
 
 #### Testes na NVM
 ```bash
+williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ pwd
+/mnt/nvram0/william/real_persistent_memory
+williamsena@node05:/mnt/nvram0/william/real_persistent_memory$ time ./test 90
+...
+94371820/94371840 - pos[85534009] = !
+94371821/94371840 - pos[65834371] = o
+94371822/94371840 - pos[62858541] = !
+94371823/94371840 - pos[88387636] = Q
+94371824/94371840 - pos[49491174] = $
+94371825/94371840 - pos[80567649] = w
+94371826/94371840 - pos[31661687] = O
+94371827/94371840 - pos[55328950] = !
+94371828/94371840 - pos[92431565] = L
+94371829/94371840 - pos[80943831] = !
+94371830/94371840 - pos[18371500] = =
+94371831/94371840 - pos[28553071] = *
+94371832/94371840 - pos[73426027] = X
+94371833/94371840 - pos[19238616] = !
+94371834/94371840 - pos[9637725] = L
+94371835/94371840 - pos[34034551] = K
+94371836/94371840 - pos[32363529] = w
+94371837/94371840 - pos[52159944] = !
+94371838/94371840 - pos[44941995] = |
+94371839/94371840 - pos[57480475] = !
+94371840/94371840 - pos[66625341] = }
+[INFO ] time spent: 332.375155s
 
+real	6m9.768s
+user	0m45.213s
+sys	4m47.502s
 ```
 
 ## Testes no host local
