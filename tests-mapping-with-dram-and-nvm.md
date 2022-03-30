@@ -47,6 +47,11 @@ Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtr
                                  tdq rdpid md_clear pconfig flush_l1d arch_capabilities
 ``` 
 
+####
+```bash
+williamsena@node05:dd if=/dev/zero of=/mnt/nvram0/william/real_persistent_memory/page bs=1048576 count=100
+```
+
 #### Teste no disco
 ```bash
 williamsena@node05:~/workspace/c_programs/real_persistent_memory$  make
