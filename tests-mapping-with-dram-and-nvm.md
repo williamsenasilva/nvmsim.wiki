@@ -47,6 +47,50 @@ Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtr
                                  tdq rdpid md_clear pconfig flush_l1d arch_capabilities
 ``` 
 
+## New
+Realizei algumas modificações para poder testar:
+teste 1 - mapeamento na memória
+teste 2 - mapeamento no  disco 
+teste 3 - mapeamento na memória persistente
+
+Eu esperava que:
+teste 1 - fosse o mais rápido de todos (Sim, foi mesmo)
+teste 2 - fosse mais lento que teste 3 (Não, foi 3x menor)
+
+Os cálculos de tempo só levam em consideração as leituras aleatórias
+
+**Teste 1**
+```bash
+# mmap 180MB na memória
+$ ./test 180
+[INFO ] size memory: 180M | time spent: 5.73s | sum: 12724680557
+
+# mmap 180MB no disco
+$ ./test 180 /home/williamsena/pagefile_william
+[INFO ] size memory: 180M | time spent: 6.35s | sum: 12724370962
+
+# mmap 180MB na memória persistente
+$ ./test 180 /mnt/nvram0/pagefile_william
+[INFO ] size memory: 180M | time spent: 18.67s | sum: 12725329680
+```
+
+**Teste 2**
+```bash
+# mmap 1.6GB na memória
+$ ./test 18000 
+[INFO ] size memory: 1616M | time spent: 59.81s | sum: 114237848274
+
+# mmap 1.6GB no disco
+$ ./test 18000 /home/williamsena/pagefile_william
+[INFO ] size memory: 1616M | time spent: 60.05s | sum: 114238335946
+
+# mmap 1.6GB na memória persistente
+$ ./test 18000 /mnt/nvram0/pagefile_william 
+[INFO ] size memory: 1616M | time spent: 181.83s | sum: 114237328674
+```
+
+## Old
+
 ####
 ```bash
 williamsena@node05:dd if=/dev/zero of=/mnt/nvram0/william/real_persistent_memory/page bs=1048576 count=100
