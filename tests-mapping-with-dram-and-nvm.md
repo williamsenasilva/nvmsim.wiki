@@ -47,6 +47,29 @@ Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtr
                                  tdq rdpid md_clear pconfig flush_l1d arch_capabilities
 ``` 
 
+## Testes com escritas
+
+#### Teste 1 - Mapeamento na memória DRAM
+```bash
+$ ./test 18000 
+ Size Memory       Time Spent (R)       Time Spent (W)                  Sum
+      1616MB               58.31s                4.85s         114238876260
+```
+
+#### Teste 2 - Mapeamento no disco
+```bash
+$ ./test 18000 /home/williamsena/workspace/c_programs/real_persistent_memory/pagefile_william
+ Size Memory       Time Spent (R)       Time Spent (W)                  Sum
+      1616MB               60.13s                9.62s         114239294808
+```
+
+#### Teste 3 - Mapeamento na memória NVM
+```bash
+$ ./test 18000 /mnt/nvram0/pagefile_william
+ Size Memory       Time Spent (R)       Time Spent (W)                  Sum
+      1616MB              181.63s                5.14s         114238264893
+```
+
 ## New
 Realizei algumas modificações para poder testar:
 teste 1 - mapeamento na memória
