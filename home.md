@@ -54,9 +54,10 @@ Logs das simulações realizadas
 * [Logs da geração dos gráficos de tempo e latência](logs-generate-graphs)
 
 #### Testes com memória persistente
-* [Logs dos testes em memória](logs-tests-in-memory)
-* [Logs dos testes no disco](logs-tests-in-disk)
-* [Logs dos testes na memória persistente](logs-tests-in-nvm)
+* [Dados da máquina host](logs-nvmtests-host-info)
+* [Logs dos testes em memória](logs-nvmtests-tests-in-memory)
+* [Logs dos testes no disco](logs-nvmtests-tests-in-disk)
+* [Logs dos testes na memória persistente](logs-nvmtests-tests-in-nvm)
 
 ## Testes
 Documentação dos testes realizados
