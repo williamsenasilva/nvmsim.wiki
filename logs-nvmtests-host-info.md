@@ -57,5 +57,15 @@ tmpfs                            63G     0   63G   0% /sys/fs/cgroup
 /dev/loop4                       44M   44M     0 100% /snap/snapd/14978
 /dev/loop5                       68M   68M     0 100% /snap/lxd/21835
 /dev/loop6                       62M   62M     0 100% /snap/core20/1328
-```
 
+$ fdisk -l
+fdisk: cannot open /dev/loop0: Permission denied
+fdisk: cannot open /dev/loop1: Permission denied
+fdisk: cannot open /dev/loop2: Permission denied
+fdisk: cannot open /dev/loop3: Permission denied
+fdisk: cannot open /dev/loop4: Permission denied
+fdisk: cannot open /dev/loop5: Permission denied
+fdisk: cannot open /dev/loop6: Permission denied
+fdisk: cannot open /dev/sda: Permission denied
+fdisk: cannot open /dev/pmem0: Permission denied
+```
