@@ -69,7 +69,7 @@ Performance counter stats for './test_mmap 1800 1':
 # TODO: Este teste deu Segmentation fault
 ./test_mmap: Segmentation fault
 
- Performance counter stats for './test_mmap 18000 1':
+Performance counter stats for './test_mmap 18000 1':
 
          8,606,791      LLC-store-misses                                            
             91,940      LLC-load-misses                                             
@@ -79,4 +79,3 @@ Performance counter stats for './test_mmap 1800 1':
        5.653521000 seconds user
        0.531766000 seconds sys
 ```
-
