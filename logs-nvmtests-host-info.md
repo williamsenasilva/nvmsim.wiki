@@ -68,4 +68,8 @@ fdisk: cannot open /dev/loop5: Permission denied
 fdisk: cannot open /dev/loop6: Permission denied
 fdisk: cannot open /dev/sda: Permission denied
 fdisk: cannot open /dev/pmem0: Permission denied
+
+sudo fdisk -l
+[sudo] password for williamsena: 
+williamsena is not in the sudoers file.  This incident will be reported.
 ```
